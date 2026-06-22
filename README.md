@@ -7,6 +7,8 @@ A small native Android music player for local MP3/audio files.
 - Create and delete named playlists.
 - Add multiple MP3/audio files to a playlist with the Android file picker.
 - Persist playlists and file access using content URIs.
+- Assign reusable keywords to tracks for consistent labeling.
+- Search tracks by title or keyword.
 - Play, pause, previous, and next controls.
 - Shuffle mode.
 - Repeat off, repeat playlist, and repeat track modes.
